@@ -15,6 +15,10 @@
     "chrome-devtools": {
       "command": "npx",
       "args": ["chrome-devtools-mcp@latest", "--isolated=true"]
+    },
+    "playwright": {
+      "command": "playwright-mcp",
+      "args": []
     }
   }
 }
