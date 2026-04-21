@@ -47,7 +47,8 @@ The repo's own `CLAUDE.md` tells Claude how to onboard you, so you don't have to
 │   ├── 18-auto-memory-system.md     The file-based memory system (NEW)
 │   ├── 19-randomphonebuilds-publishing.md  GitHub Pages publishing pattern (NEW)
 │   ├── 20-claude-brain-sync.md      Cross-machine sync strategy (NEW)
-│   └── 21-matts-current-stack.md    Reference: exactly what Matt runs today (NEW)
+│   ├── 21-matts-current-stack.md    Reference: exactly what Matt runs today (NEW)
+│   └── 22-playwright-automation.md  Browser automation recipes with Playwright (NEW)
 ├── configs/
 │   ├── starter-settings.json        5 MCP servers ready to install
 │   ├── starter-claude.md            A CLAUDE.md template for your own machine
@@ -60,7 +61,7 @@ The repo's own `CLAUDE.md` tells Claude how to onboard you, so you don't have to
 
 ## The path
 
-Not everyone wants all 21 guides at once. Here's the recommended order:
+Not everyone wants all 22 guides at once. Here's the recommended order:
 
 - **Phase 1 — Install** (30 min)
   - Homebrew, Node, Git, GitHub CLI, Claude Code
@@ -86,11 +87,11 @@ Not everyone wants all 21 guides at once. Here's the recommended order:
   - Firecrawl web scraping (guide 12)
   - Anything else you want
 
-You do NOT need all 21. Get through phase 3 and you're already in the top 5% of Claude Code users.
+You do NOT need all 22. Get through phase 3 and you're already in the top 5% of Claude Code users.
 
 ## Why this exists
 
-Matt wanted you to have the version he'd wish someone had handed him when he started. Guides 1-17 are the same ones his cousin Tyler wrote for him back in March. Guides 18-21 are Matt's own additions covering everything he's built since.
+Matt wanted you to have the version he'd wish someone had handed him when he started. Guides 1-17 are the same ones his cousin Tyler wrote for him back in March. Guides 18-22 are Matt's own additions covering everything he's built since.
 
 If anything is unclear, text Matt. Or ask Claude — that's kind of the point.
 

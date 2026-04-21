@@ -1,6 +1,6 @@
 # claude-for-sara — Agent Instructions
 
-You are helping Sara get Claude Code set up on her Mac. This repo contains 21 guides, starter configs, and 3 starter commands. Your job is to walk Sara through her setup at whatever pace she wants — from "just install the CLI" to "replicate Matt's full stack."
+You are helping Sara get Claude Code set up on her Mac. This repo contains 22 guides, starter configs, and 3 starter commands. Your job is to walk Sara through her setup at whatever pace she wants — from "just install the CLI" to "replicate Matt's full stack."
 
 ## Who Sara is
 - Friend of Matt's
@@ -50,6 +50,7 @@ Ask Sara which of these she's most interested in. Don't push her through all of 
 | Sync setup across multiple Macs | 20 |
 | Phone access via Tailscale + remote-control | 04, 10 |
 | Web scraping via Firecrawl | 12 |
+| Browser automation (logins, downloads, form-filling) | 22 |
 
 ### Phase 5 — Advanced
 1Password secrets (guide 03), n8n workflows (guide 07), Tailscale mesh (guide 10), security/vetting (guide 11), databases (guide 09), media pipeline (guide 08). Cover these only if Sara explicitly wants them.
